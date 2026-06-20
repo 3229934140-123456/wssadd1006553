@@ -1,0 +1,242 @@
+.report-detail-page {
+  padding: 20px;
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #3498db;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #2980b9;
+}
+
+.btn-secondary {
+  background: #ecf0f1;
+  color: #555;
+}
+
+.btn-secondary:hover {
+  background: #dfe6e9;
+}
+
+.report-preview-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.report-paper {
+  width: 720px;
+  background: #fff;
+  padding: 48px 56px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  min-height: 900px;
+}
+
+.report-header {
+  text-align: center;
+  border-bottom: 2px solid #2c3e50;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+.clinic-name {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 8px;
+}
+
+.clinic-info {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.8;
+}
+
+.report-title {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  margin: 16px 0 24px 0;
+  color: #2c3e50;
+}
+
+.patient-info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.patient-info-table td {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.patient-info-table .label {
+  background: #f8f9fa;
+  width: 80px;
+  font-weight: 500;
+  color: #555;
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 20px 0 12px 0;
+  padding-left: 10px;
+  border-left: 4px solid #3498db;
+}
+
+.content-box {
+  background: #fafafa;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  padding: 16px;
+  line-height: 2;
+  min-height: 60px;
+}
+
+.content-box pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: inherit;
+  font-size: 14px;
+  color: #444;
+  margin: 0;
+}
+
+.highlight-note {
+  background: #fff3cd;
+  border-left: 4px solid #ffc107;
+  padding: 12px 16px;
+  margin: 12px 0;
+  color: #856404;
+  font-size: 14px;
+  border-radius: 0 4px 4px 0;
+}
+
+.highlight-note.highlighted {
+  background: #f8d7da;
+  border-left-color: #dc3545;
+  color: #721c24;
+  font-weight: 500;
+}
+
+.signature-section {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 30px;
+}
+
+.signature-item {
+  text-align: center;
+  flex: 1;
+}
+
+.signature-line {
+  border-bottom: 1px solid #333;
+  width: 140px;
+  margin: 0 auto 8px auto;
+  height: 40px;
+  font-size: 14px;
+}
+
+.signature-label {
+  font-size: 13px;
+  color: #666;
+}
+
+.report-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.status-bar {
+  text-align: center;
+  padding: 12px;
+}
+
+.status-badge {
+  display: inline-block;
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  font-weight: 500;
+}
+
+.status-draft {
+  background: #ecf0f1;
+  color: #7f8c8d;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-confirmed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
